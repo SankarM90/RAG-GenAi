@@ -1,0 +1,41 @@
+Scenario 1: Chatbot Gives Old Offers
+
+Connect the chatbot to the latest offers API or database.
+Fetch updated offers when users ask.
+Pass the latest offers to the ChatGPT API.
+Generate answers using updated information.
+Test the chatbot.
+
+Scenario 2: Chatbot Recommends Random Products
+
+Collect user preferences like budget, brand, and category.
+Store user preferences.
+Filter products based on preferences.
+Pass matching products to the ChatGPT API.
+Generate personalized recommendations.
+
+Scenario 3: Finance Chatbot Gives Different Answers
+
+Set a low temperature, if supported.
+Create a clear system prompt.
+Use trusted financial data.
+Follow a fixed response format.
+Test the same question multiple times.
+
+Scenario 4: Legal Chatbot Gives Inaccurate Answers
+
+Collect verified legal documents.
+Store documents in a knowledge base.
+Use RAG to retrieve relevant information.
+Pass the retrieved information to the ChatGPT API.
+Generate answers with legal references.
+Escalate complex cases to legal experts.
+
+Scenario 5: Healthcare Chatbot Gives Incorrect Advice
+
+Collect verified medical information.
+Store it in a knowledge base.
+Use RAG to retrieve relevant information.
+Add safety guardrails.
+Generate answers using verified information.
+Refer high-risk cases to healthcare professionals.
